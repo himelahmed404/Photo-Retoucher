@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 
 import DetailGallery from "@/components/services/DetailGallery";
 import DetailHero from "@/components/services/DetailHero";
+import DetailProcess from "@/components/services/DetailProcess";
 import servicesData from "../../../../public/data/data.json";
 
 export function generateStaticParams() {
@@ -34,6 +35,7 @@ export default async function ServiceDetailPage({ params }) {
     <main className="flex-1">
       <DetailHero service={service} />
       <DetailGallery items={service.gallery} />
+      <DetailProcess />
     </main>
   );
 }
