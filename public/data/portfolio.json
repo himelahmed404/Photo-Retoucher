@@ -1,0 +1,97 @@
+{
+  "categories": [
+    "All",
+    "Product photo",
+    "Photo Retouching",
+    "Real Estate",
+    "Jewellery Photo",
+    "Photo Restoration",
+    "Motion & Video"
+  ],
+  "items": [
+    {
+      "id": "guitar",
+      "category": "Product photo",
+      "alt": "Toy guitar background removal",
+      "beforeSrc": "/Images/Product/portfolio-01-before.webp",
+      "afterSrc": "/Images/Product/portfolio-01-after.webp"
+    },
+    {
+      "id": "bottles",
+      "category": "Product photo",
+      "alt": "Glass bottle lamps background removal",
+      "beforeSrc": "/Images/Product/portfolio-02-before.webp",
+      "afterSrc": "/Images/Product/portfolio-02-after.webp"
+    },
+    {
+      "id": "onesie",
+      "category": "Product photo",
+      "alt": "Baby onesie background removal",
+      "beforeSrc": "/Images/Product/portfolio-03-before.webp",
+      "afterSrc": "/Images/Product/portfolio-03-after.webp"
+    },
+    {
+      "id": "girl",
+      "category": "Photo Retouching",
+      "alt": "Portrait hair masking",
+      "beforeSrc": "/Images/Product/portfolio-04-before.webp",
+      "afterSrc": "/Images/Product/portfolio-04-after.webp"
+    },
+    {
+      "id": "ball",
+      "category": "Product photo",
+      "alt": "Toy ball clipping path",
+      "beforeSrc": "/Images/Product/portfolio-05-before.webp",
+      "afterSrc": "/Images/Product/portfolio-05-after.webp"
+    },
+    {
+      "id": "dress",
+      "category": "Photo Retouching",
+      "alt": "Dress color change retouching",
+      "beforeSrc": "/Images/Product/portfolio-06-before.webp",
+      "afterSrc": "/Images/Product/portfolio-06-after.webp"
+    },
+    {
+      "id": "cream",
+      "category": "Product photo",
+      "alt": "Cosmetic jar background removal",
+      "beforeSrc": "/Images/Product/portfolio-07-before.webp",
+      "afterSrc": "/Images/Product/portfolio-07-after.webp"
+    },
+    {
+      "id": "shirt",
+      "category": "Product photo",
+      "alt": "Pink shirt ghost mannequin",
+      "beforeSrc": "/Images/Product/portfolio-08-before.webp",
+      "afterSrc": "/Images/Product/portfolio-08-after.webp"
+    },
+    {
+      "id": "ball-2",
+      "category": "Photo Restoration",
+      "alt": "Toy ball clipping path",
+      "beforeSrc": "/Images/Product/portfolio-05-before.webp",
+      "afterSrc": "/Images/Product/portfolio-05-after.webp"
+    },
+    {
+      "id": "ring",
+      "category": "Jewellery Photo",
+      "alt": "Emerald ring retouching",
+      "beforeSrc": "/Images/Product/portfolio-09-before.webp",
+      "afterSrc": "/Images/Product/portfolio-09-after.webp"
+    },
+    {
+      "id": "soap",
+      "category": "Product photo",
+      "alt": "Dish soap bottle background removal",
+      "beforeSrc": "/Images/Product/portfolio-10-before.webp",
+      "afterSrc": "/Images/Product/portfolio-10-after.webp"
+    },
+    {
+      "id": "blazer",
+      "category": "Product photo",
+      "alt": "Plaid blazer ghost mannequin",
+      "beforeSrc": "/Images/Product/portfolio-11-before.webp",
+      "afterSrc": "/Images/Product/portfolio-11-after.webp"
+    }
+  ]
+}
