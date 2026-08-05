@@ -100,5 +100,96 @@
       "readTime": "05",
       "image": "/Images/Blogs/blog-9.png"
     }
-  ]
+  ],
+  "details": {
+    "categoryLabel": "Product photography",
+    "title": "How to Choose a Photo Retouching Company: 5 Red Flags To Avoid",
+    "titleHighlight": "Photo Retouching",
+    "excerpt": "Picking the wrong photo retouching company costs more than the invoice. Use these five red flags to vet any retouching agency before you commit",
+    "heroImage": "/Images/Blogs/detail-hero.png",
+    "infographic": "/Images/Blogs/detail-infographic.png",
+    "infographicAlt": "Photo retouching quality control workflow: secure upload, professional hand-edit, and final review and delivery in JPG, GIF, TIFF, or PNG formats.",
+    "toc": [
+      {
+        "id": "red-flag-1",
+        "label": "Red Flag 1: They Can't Explain Their Quality Control Process"
+      },
+      {
+        "id": "red-flag-2",
+        "label": "Red Flag 2: Weak File Handling and No Clear Confidentiality Process"
+      },
+      {
+        "id": "red-flag-3",
+        "label": "Red Flag 3: They Cannot Scale With You"
+      },
+      {
+        "id": "red-flag-4",
+        "label": "Red Flag 4: Pricing Is Unclear Until You Are Already Committed"
+      },
+      {
+        "id": "red-flag-5",
+        "label": "Red Flag 5: No Free Trial or Sample Option"
+      },
+      {
+        "id": "vetting-checklist",
+        "label": "The Vetting Checklist: 5 Questions to Ask Before You Sign Anything"
+      },
+      {
+        "id": "stop-gambling",
+        "label": "Stop Gambling With Your Image Quality"
+      }
+    ],
+    "intro": "Some providers are excellent. Many are not. The gap between a quick fix and a reliable long-term partner usually only shows up when something breaks. Before you outsource photo editing, run through the five red flags below. Each one highlights a risk that can cost ecommerce teams time, money, and trust.",
+    "sections": [
+      {
+        "id": "red-flag-1",
+        "paragraphs": [
+          "Ask any retouching company how quality is checked before delivery. If the answer is vague, that tells you a lot."
+        ],
+        "showInfographic": true
+      },
+      {
+        "id": "red-flag-2",
+        "paragraphs": [
+          "A professional service should be able to explain the process clearly – who edits the image, who reviews it, and what happens before delivery."
+        ]
+      },
+      {
+        "id": "red-flag-3",
+        "paragraphs": [
+          "A professional service should be able to explain the process clearly – who edits the image, who reviews it, and what happens before delivery."
+        ]
+      },
+      {
+        "id": "red-flag-4",
+        "paragraphs": [
+          "Ask any retouching company how quality is checked before delivery. If the answer is vague, that tells you a lot."
+        ]
+      },
+      {
+        "id": "red-flag-5",
+        "paragraphs": [
+          "A professional service should be able to explain the process clearly – who edits the image, who reviews it, and what happens before delivery."
+        ]
+      },
+      {
+        "id": "vetting-checklist",
+        "paragraphs": [
+          "Some providers are excellent. Many are not. The gap between a quick fix and a reliable long-term partner usually only shows up when something breaks. Before you outsource photo editing, run through the five red flags below."
+        ]
+      },
+      {
+        "id": "stop-gambling",
+        "paragraphs": [
+          "A professional service should be able to explain the process clearly – who edits the image, who reviews it, and what happens before delivery."
+        ]
+      }
+    ],
+    "tags": [
+      "Ecommerce photography",
+      "Outsourcing",
+      "Photo retouching",
+      "Product photography"
+    ]
+  }
 }
