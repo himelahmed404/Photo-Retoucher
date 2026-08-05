@@ -1,5 +1,7 @@
 import Hero from "@/components/portfolio/Hero";
 import WereVirtual from "@/components/portfolio/WereVirtual";
+import FAQ from "@/components/shared/FAQ";
+import PricingCalculator from "@/components/shared/PricingCalculator";
 
 export const metadata = {
   title: "Portfolio | Photo Retoucher",
@@ -12,6 +14,8 @@ export default function PortfolioPage() {
     <main className="flex-1">
       <Hero />
       <WereVirtual />
+      <PricingCalculator/>
+      <FAQ/>
     </main>
   );
 }
