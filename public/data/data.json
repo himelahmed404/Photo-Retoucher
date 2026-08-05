@@ -1,0 +1,85 @@
+{
+  "categories": [
+    "All",
+    "Product photo",
+    "Photo Retouching",
+    "Real Estate",
+    "Jewellery Photo",
+    "Photo Restoration"
+  ],
+  "services": [
+    {
+      "title": "Clipping Path",
+      "slug": "clipping-path",
+      "category": "Product photo",
+      "description": "Hand-drawn clipping paths give you crisp, clean cutouts that you can put on any background.",
+      "price": "Starting at $0.20 per image"
+    },
+    {
+      "title": "Background Removal",
+      "slug": "background-removal",
+      "category": "Product photo",
+      "description": "Make product photos pop with a clean white (or any other color you choose) background.",
+      "price": "Starting at $0.20 per image"
+    },
+    {
+      "title": "Photo Retouching",
+      "slug": "photo-retouching",
+      "category": "Photo Retouching",
+      "description": "Hand-drawn clipping paths give you crisp, clean cutouts that you can put on any background.",
+      "price": "Starting at $0.20 per image",
+      "imageSlug": "image-masking-2"
+    },
+    {
+      "title": "Ghost Mannequin",
+      "slug": "ghost-mannequin",
+      "category": "Product photo",
+      "description": "Make product photos pop with a clean white (or any other color you choose) background.",
+      "price": "Starting at $0.20 per image"
+    },
+    {
+      "title": "Image Masking",
+      "slug": "image-masking",
+      "category": "Product photo",
+      "description": "For more intricate shots (like anything involving hair or fur), image masking gives you that extra level of precision, for cutouts that look completely natural.",
+      "price": "Starting at $0.20 per image"
+    },
+    {
+      "title": "Jewelry Retouching",
+      "slug": "jewelry-retouching",
+      "category": "Jewellery Photo",
+      "description": "Natural-looking shadows make products look more realistic — and generate more sales. Add depth and make your images more visually appealing.",
+      "price": "Starting at $0.20 per image"
+    },
+    {
+      "title": "Ecommerce Photo Editing",
+      "slug": "ecommerce-photo",
+      "category": "Product photo",
+      "description": "Get the perfect shot, even after the fact. Correct flaws or imperfections, and make every element of your image shine.",
+      "price": "Starting at $0.20 per image"
+    },
+    {
+      "title": "Product Photo Editing",
+      "slug": "product-photo",
+      "category": "Product photo",
+      "description": "Remove mannequins or models to showcase the natural fit and drape of apparel, while still keeping the focus on your products.",
+      "price": "Starting at $0.20 per image"
+    },
+    {
+      "title": "Real Estate Photo Editing",
+      "slug": "real-estate-photo",
+      "category": "Real Estate",
+      "description": "Get perfectly symmetric apparel product photos. We mirror your photos by hand—no templates, no shortcuts. Ideal for apparel, ecommerce, and product photography.",
+      "price": "Starting at $0.20 per image",
+      "imageSlug": "ecommerce-photo"
+    },
+    {
+      "title": "AI-Generated Models for Clothing",
+      "slug": "ai-generated-models",
+      "category": "Product photo",
+      "description": "Make product photos pop with clean white (or any color you choose) background. Put your images on any background color or setting",
+      "price": "Starting at $0.20 per image",
+      "imageSlug": "services-hero-product"
+    }
+  ]
+}
