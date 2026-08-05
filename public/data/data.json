@@ -41,8 +41,37 @@
       "title": "Image Masking",
       "slug": "image-masking",
       "category": "Product photo",
+      "tagline": "Remove backgrounds from hair, fur, and difficult borders",
       "description": "For more intricate shots (like anything involving hair or fur), image masking gives you that extra level of precision, for cutouts that look completely natural.",
-      "price": "Starting at $0.20 per image"
+      "heroDescription": "Outsource nitty-gritty photo masking work so you can get back to advanced edits and running your business.",
+      "price": "Starting at $0.20 per image",
+      "detailsImageSlug": "service-details-image-masking",
+      "gallery": [
+        {
+          "title": "Fine Feather Masking",
+          "description": "Fine From simple clipping paths to advanced photo retouching,",
+          "beforeSrc": "/Images/Product/gallery-handbag-before.webp",
+          "afterSrc": "/Images/Product/gallery-handbag-after.webp"
+        },
+        {
+          "title": "Complex Object Masking",
+          "description": "Clean cutouts for intricate products with multiple overlapping edges.",
+          "beforeSrc": "/Images/Product/gallery-bottles-before.webp",
+          "afterSrc": "/Images/Product/gallery-bottles-after.webp"
+        },
+        {
+          "title": "Apparel Masking",
+          "description": "Precise masking for clothing, fabrics, and soft product edges.",
+          "beforeSrc": "/Images/Product/gallery-onesie-before.webp",
+          "afterSrc": "/Images/Product/gallery-onesie-after.webp"
+        },
+        {
+          "title": "Hair & Detail Masking",
+          "description": "Remove backgrounds from hair, fur, and difficult borders.",
+          "beforeSrc": "/Images/Product/gallery-girl-before.webp",
+          "afterSrc": "/Images/Product/gallery-girl-after.webp"
+        }
+      ]
     },
     {
       "title": "Jewelry Retouching",

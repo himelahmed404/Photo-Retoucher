@@ -135,13 +135,13 @@ export default function ServicesCatalog() {
               const images = getServiceImages(service);
               return (
                 <ServiceListCard
-                  key={service.title}
+                  key={service.slug}
                   title={service.title}
                   description={service.description}
                   price={service.price}
                   beforeSrc={images.beforeSrc}
                   afterSrc={images.afterSrc}
-                  detailsHref="#"
+                  detailsHref={`/services/${service.slug}`}
                 />
               );
             })}

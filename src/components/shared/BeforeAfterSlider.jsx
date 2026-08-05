@@ -11,6 +11,8 @@ export default function BeforeAfterSlider({
   className = "",
   priority = false,
   compact = false,
+  interactive = true,
+  aspectClass = "aspect-[640/494]",
 }) {
   const ref = useRef(null);
   const [pos, setPos] = useState(50);
@@ -22,7 +24,7 @@ export default function BeforeAfterSlider({
     : "top-5 rounded-md px-3.5 py-2 text-base";
   const sizes = compact
     ? "(max-width: 640px) 50vw, 240px"
-    : "(max-width: 1024px) 100vw, 640px";
+    : "(max-width: 1024px) 100vw, 1062px";
 
   function move(clientX) {
     const box = ref.current?.getBoundingClientRect();
@@ -34,18 +36,32 @@ export default function BeforeAfterSlider({
   return (
     <div
       ref={ref}
-      className={`relative aspect-[640/494] w-full cursor-col-resize overflow-hidden border-[#0041ff] select-none ${frame} ${className}`}
-      onPointerDown={(e) => {
-        dragging.current = true;
-        e.currentTarget.setPointerCapture(e.pointerId);
-        move(e.clientX);
-      }}
-      onPointerMove={(e) => {
-        if (dragging.current) move(e.clientX);
-      }}
-      onPointerUp={() => {
-        dragging.current = false;
-      }}
+      className={`relative w-full overflow-hidden border-[#0041ff] select-none ${aspectClass} ${frame} ${
+        interactive ? "cursor-col-resize" : "pointer-events-none"
+      } ${className}`}
+      onPointerDown={
+        interactive
+          ? (e) => {
+              dragging.current = true;
+              e.currentTarget.setPointerCapture(e.pointerId);
+              move(e.clientX);
+            }
+          : undefined
+      }
+      onPointerMove={
+        interactive
+          ? (e) => {
+              if (dragging.current) move(e.clientX);
+            }
+          : undefined
+      }
+      onPointerUp={
+        interactive
+          ? () => {
+              dragging.current = false;
+            }
+          : undefined
+      }
     >
       <Image
         src={afterSrc}
