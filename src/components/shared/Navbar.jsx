@@ -29,7 +29,7 @@ function Logo() {
   return (
     <Link href="/" className="relative h-[48px] w-27.5 shrink-0 lg:h-[63px] lg:w-[145px]">
       <Image
-        src="/Images/Illustration/logo.svg"
+        src="/Images/logo.svg"
         alt="Photo Retoucher"
         fill
         className="object-contain object-left"

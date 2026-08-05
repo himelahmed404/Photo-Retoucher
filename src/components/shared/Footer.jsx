@@ -43,22 +43,22 @@ const socialLinks = [
   {
     label: "Facebook",
     href: "#",
-    src: "/Images/Illustration/social-facebook.svg",
+    src: "/Images/Social/facebook.svg",
   },
   {
     label: "Instagram",
     href: "#",
-    src: "/Images/Illustration/social-instagram.svg",
+    src: "/Images/Social/instagram.svg",
   },
   {
     label: "Pinterest",
     href: "#",
-    src: "/Images/Illustration/social-pinterest.svg",
+    src: "/Images/Social/pinterest.svg",
   },
   {
     label: "LinkedIn",
     href: "#",
-    src: "/Images/Illustration/social-linkedin.svg",
+    src: "/Images/Social/linkedin.svg",
   },
 ];
 
@@ -112,7 +112,7 @@ function FooterCta() {
     <div className="relative overflow-hidden rounded-2xl bg-[#23178b]">
       {/* Decorative blur graphics */}
       <Image
-        src="/Images/Illustration/cta-deco-left.png"
+        src="/Images/BG/cta-deco-left.png"
         alt=""
         width={598}
         height={626}
@@ -120,7 +120,7 @@ function FooterCta() {
         aria-hidden
       />
       <Image
-        src="/Images/Illustration/cta-deco-right.png"
+        src="/Images/BG/cta-deco-right.png"
         alt=""
         width={509}
         height={484}
@@ -199,7 +199,7 @@ export default function Footer() {
     >
       {/* Decorative side curves */}
       <Image
-        src="/Images/Illustration/footer-curve-left.svg"
+        src="/Images/BG/footer-curve-left.svg"
         alt=""
         width={218}
         height={473}
@@ -207,7 +207,7 @@ export default function Footer() {
         aria-hidden
       />
       <Image
-        src="/Images/Illustration/footer-curve-right.svg"
+        src="/Images/BG/footer-curve-right.svg"
         alt=""
         width={218}
         height={473}
@@ -227,7 +227,7 @@ export default function Footer() {
               className="relative h-[64px] w-[148px] shrink-0 sm:h-[80px] sm:w-[184px] lg:h-[94px] lg:w-[217px]"
             >
               <Image
-                src="/Images/Illustration/logo.svg"
+                src="/Images/logo.svg"
                 alt="Photo Retoucher"
                 fill
                 className="object-contain object-left"

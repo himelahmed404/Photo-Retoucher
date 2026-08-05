@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="66" height="66" viewBox="0 0 66 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 4">
+<circle id="Ellipse 6" cx="33" cy="33" r="33" fill="url(#paint0_linear_0_27)"/>
+<g id="game-icons:rank-3">
+<path id="Vector" d="M32.9141 51.2266L18.8805 44.0078V14.2734H47.1195V44.0078L32.9141 51.2266ZM20.2555 43.1708L32.9141 49.6797L45.7445 43.1691V15.6484H20.2555V43.1708ZM36.3782 28.7041L35.1321 24.7509L38.4665 22.282L34.3183 22.245L33 18.3073L31.6826 22.2416L27.5344 22.2785L30.8687 24.7475L29.6227 28.7006L33.0009 26.2944L36.3782 28.7041ZM32.8393 37.5195L41.2844 33.2321V28.9438L32.8505 33.2252L24.7156 29.0409V33.3378L32.8393 37.5195ZM32.8505 40.3263L24.7156 36.142V40.4388L32.8402 44.6171L41.2852 40.3297V36.0414L32.8505 40.3263Z" fill="white"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_27" x1="33" y1="0" x2="33" y2="66" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0041FF"/>
+<stop offset="1" stop-color="#21409A"/>
+</linearGradient>
+</defs>
+</svg>
