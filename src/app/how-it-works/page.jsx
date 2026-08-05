@@ -6,6 +6,9 @@ import Step4 from "@/components/how-it-works/Step4";
 import Step5 from "@/components/how-it-works/Step5";
 import OurServices from "@/components/how-it-works/OurServices";
 import PerfectForEveryone from "@/components/shared/PerfectForEveryone";
+import PricingCalculator from "@/components/shared/PricingCalculator";
+import Testimonials from "@/components/shared/Testimonials";
+import FAQ from "@/components/shared/FAQ";
 
 export const metadata = {
   title: "How It Works | Photo Retoucher",
@@ -24,6 +27,9 @@ export default function HowItWorksPage() {
       <Step5 />
       <PerfectForEveryone />
       <OurServices />
+      <PricingCalculator/>
+      <Testimonials/>
+      <FAQ/>
     </main>
   );
 }

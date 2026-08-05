@@ -1,0 +1,104 @@
+{
+  "categories": [
+    "All",
+    "Product photo editing",
+    "Photo Retouching",
+    "Real Estate Photo Editing",
+    "Jewellery Photo",
+    "Photo Restoration",
+    "Motion & Video"
+  ],
+  "postsPerPage": 9,
+  "posts": [
+    {
+      "slug": "choose-photo-retouching-company",
+      "title": "How to Choose a Photo Retouching Company: 5 Red Flags To Avoid",
+      "author": "shovonahmed",
+      "date": "Jan 21, 2025",
+      "category": "Product photo editing",
+      "categoryLabel": "Product photography",
+      "readTime": "05",
+      "image": "/Images/Blogs/blog-1.png"
+    },
+    {
+      "slug": "product-photo-editing-workflow",
+      "title": "How to Choose a Photo Retouching Company: 5 Red Flags To Avoid",
+      "author": "shovonahmed",
+      "date": "Jan 21, 2025",
+      "category": "Photo Retouching",
+      "categoryLabel": "Product photography",
+      "readTime": "05",
+      "image": "/Images/Blogs/blog-2.png"
+    },
+    {
+      "slug": "ecommerce-image-tips",
+      "title": "How to Choose a Photo Retouching Company: 5 Red Flags To Avoid",
+      "author": "shovonahmed",
+      "date": "Jan 21, 2025",
+      "category": "Product photo editing",
+      "categoryLabel": "Product photography",
+      "readTime": "05",
+      "image": "/Images/Blogs/blog-3.png"
+    },
+    {
+      "slug": "jewellery-photo-retouching-guide",
+      "title": "How to Choose a Photo Retouching Company: 5 Red Flags To Avoid",
+      "author": "shovonahmed",
+      "date": "Jan 21, 2025",
+      "category": "Jewellery Photo",
+      "categoryLabel": "Product photography",
+      "readTime": "05",
+      "image": "/Images/Blogs/blog-4.png"
+    },
+    {
+      "slug": "apparel-photo-editing-basics",
+      "title": "How to Choose a Photo Retouching Company: 5 Red Flags To Avoid",
+      "author": "shovonahmed",
+      "date": "Jan 21, 2025",
+      "category": "Photo Retouching",
+      "categoryLabel": "Product photography",
+      "readTime": "05",
+      "image": "/Images/Blogs/blog-5.png"
+    },
+    {
+      "slug": "real-estate-photo-editing-tips",
+      "title": "How to Choose a Photo Retouching Company: 5 Red Flags To Avoid",
+      "author": "shovonahmed",
+      "date": "Jan 21, 2025",
+      "category": "Real Estate Photo Editing",
+      "categoryLabel": "Product photography",
+      "readTime": "05",
+      "image": "/Images/Blogs/blog-6.png"
+    },
+    {
+      "slug": "photo-restoration-techniques",
+      "title": "How to Choose a Photo Retouching Company: 5 Red Flags To Avoid",
+      "author": "shovonahmed",
+      "date": "Jan 21, 2025",
+      "category": "Photo Restoration",
+      "categoryLabel": "Product photography",
+      "readTime": "05",
+      "image": "/Images/Blogs/blog-7.png"
+    },
+    {
+      "slug": "fashion-product-photography",
+      "title": "How to Choose a Photo Retouching Company: 5 Red Flags To Avoid",
+      "author": "shovonahmed",
+      "date": "Jan 21, 2025",
+      "category": "Motion & Video",
+      "categoryLabel": "Product photography",
+      "readTime": "05",
+      "image": "/Images/Blogs/blog-8.png"
+    },
+    {
+      "slug": "studio-lighting-for-product-shots",
+      "title": "How to Choose a Photo Retouching Company: 5 Red Flags To Avoid",
+      "author": "shovonahmed",
+      "date": "Jan 21, 2025",
+      "category": "Product photo editing",
+      "categoryLabel": "Product photography",
+      "readTime": "05",
+      "image": "/Images/Blogs/blog-9.png"
+    }
+  ]
+}
