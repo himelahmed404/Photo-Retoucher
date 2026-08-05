@@ -5,6 +5,7 @@ import WhyChooseUs from "@/components/landing/WhyChooseUs";
 import Testimonials from "@/components/shared/Testimonials";
 import PerfectForEveryone from "@/components/shared/PerfectForEveryone";
 import FAQ from "@/components/shared/FAQ";
+import PricingCalculator from "@/components/shared/PricingCalculator";
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
       <WhyChooseUs />
       <Testimonials />
       <PerfectForEveryone />
+      <PricingCalculator/>
       <FAQ />
     </main>
   );
