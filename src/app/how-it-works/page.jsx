@@ -1,6 +1,9 @@
 import Hero from "@/components/how-it-works/Hero";
 import Step1 from "@/components/how-it-works/Step1";
 import Step2 from "@/components/how-it-works/Step2";
+import Step3 from "@/components/how-it-works/Step3";
+import Step4 from "@/components/how-it-works/Step4";
+import Step5 from "@/components/how-it-works/Step5";
 
 export const metadata = {
   title: "How It Works | Photo Retoucher",
@@ -14,6 +17,9 @@ export default function HowItWorksPage() {
       <Hero />
       <Step1 />
       <Step2 />
+      <Step3 />
+      <Step4 />
+      <Step5 />
     </main>
   );
 }
