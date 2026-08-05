@@ -10,10 +10,19 @@ export default function BeforeAfterSlider({
   afterAlt = "After",
   className = "",
   priority = false,
+  compact = false,
 }) {
   const ref = useRef(null);
   const [pos, setPos] = useState(50);
   const dragging = useRef(false);
+
+  const frame = compact ? "rounded-[9px] border" : "rounded-2xl border-2";
+  const badge = compact
+    ? "top-2 rounded-[3px] px-1.5 py-0.5 text-[10px]"
+    : "top-5 rounded-md px-3.5 py-2 text-base";
+  const sizes = compact
+    ? "(max-width: 640px) 50vw, 240px"
+    : "(max-width: 1024px) 100vw, 640px";
 
   function move(clientX) {
     const box = ref.current?.getBoundingClientRect();
@@ -25,7 +34,7 @@ export default function BeforeAfterSlider({
   return (
     <div
       ref={ref}
-      className={`relative aspect-[640/494] w-full cursor-col-resize overflow-hidden rounded-2xl border-2 border-[#0041ff] select-none ${className}`}
+      className={`relative aspect-[640/494] w-full cursor-col-resize overflow-hidden border-[#0041ff] select-none ${frame} ${className}`}
       onPointerDown={(e) => {
         dragging.current = true;
         e.currentTarget.setPointerCapture(e.pointerId);
@@ -43,7 +52,7 @@ export default function BeforeAfterSlider({
         alt={afterAlt}
         fill
         className="object-cover"
-        sizes="(max-width: 1024px) 100vw, 640px"
+        sizes={sizes}
         priority={priority}
       />
 
@@ -56,16 +65,20 @@ export default function BeforeAfterSlider({
           alt={beforeAlt}
           fill
           className="object-cover"
-          sizes="(max-width: 1024px) 100vw, 640px"
+          sizes={sizes}
           priority={priority}
         />
         <div className="absolute inset-0 bg-black/20" />
       </div>
 
-      <span className="absolute top-5 left-5 z-10 rounded-md bg-[#1b263b] px-3.5 py-2 text-base text-white">
+      <span
+        className={`absolute z-10 bg-[#1b263b] text-white ${badge} ${compact ? "left-2" : "left-5"}`}
+      >
         Before
       </span>
-      <span className="absolute top-5 right-5 z-10 rounded-md bg-[#0041ff] px-3.5 py-2 text-base text-white">
+      <span
+        className={`absolute z-10 bg-[#0041ff] text-white ${badge} ${compact ? "right-2" : "right-5"}`}
+      >
         After
       </span>
 
@@ -73,7 +86,9 @@ export default function BeforeAfterSlider({
         className="absolute top-0 bottom-0 z-20 w-0.5 -translate-x-1/2 bg-[#0041ff]"
         style={{ left: `${pos}%` }}
       >
-        <div className="absolute top-1/2 left-1/2 size-[42px] -translate-x-1/2 -translate-y-1/2">
+        <div
+          className={`absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 ${compact ? "size-4" : "size-[42px]"}`}
+        >
           <Image
             src="/Images/Icons/slider-handle.svg"
             alt=""
