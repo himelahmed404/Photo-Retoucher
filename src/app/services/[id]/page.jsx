@@ -4,6 +4,10 @@ import DetailGallery from "@/components/services/DetailGallery";
 import DetailHero from "@/components/services/DetailHero";
 import DetailProcess from "@/components/services/DetailProcess";
 import servicesData from "../../../../public/data/data.json";
+import PricingCalculator from "@/components/shared/PricingCalculator";
+import PerfectForEveryone from "@/components/shared/PerfectForEveryone";
+import Testimonials from "@/components/shared/Testimonials";
+import FAQ from "@/components/shared/FAQ";
 
 export function generateStaticParams() {
   return servicesData.services.map((service) => ({
@@ -36,6 +40,10 @@ export default async function ServiceDetailPage({ params }) {
       <DetailHero service={service} />
       <DetailGallery items={service.gallery} />
       <DetailProcess />
+      <PricingCalculator/>
+      <PerfectForEveryone/>
+      <Testimonials/>
+      <FAQ/>
     </main>
   );
 }
