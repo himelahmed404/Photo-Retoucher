@@ -2,6 +2,9 @@ import Hero from "@/components/landing/Hero";
 import Services from "@/components/landing/Services";
 import ServicesGrid from "@/components/landing/ServicesGrid";
 import WhyChooseUs from "@/components/landing/WhyChooseUs";
+import Testimonials from "@/components/shared/Testimonials";
+import PerfectForEveryone from "@/components/shared/PerfectForEveryone";
+import FAQ from "@/components/shared/FAQ";
 
 export default function Home() {
   return (
@@ -10,6 +13,9 @@ export default function Home() {
       <Services />
       <ServicesGrid />
       <WhyChooseUs />
+      <Testimonials />
+      <PerfectForEveryone />
+      <FAQ />
     </main>
   );
 }
