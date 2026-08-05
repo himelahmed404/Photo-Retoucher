@@ -1,5 +1,8 @@
 import Hero from "@/components/services/Hero";
 import ServicesCatalog from "@/components/services/ServicesCatalog";
+import FAQ from "@/components/shared/FAQ";
+import PricingCalculator from "@/components/shared/PricingCalculator";
+import Testimonials from "@/components/shared/Testimonials";
 
 export const metadata = {
   title: "Our Services | Photo Retoucher",
@@ -12,6 +15,9 @@ export default function ServicesPage() {
     <main className="flex-1">
       <Hero />
       <ServicesCatalog />
+      <PricingCalculator/>
+      <Testimonials/>
+      <FAQ/>
     </main>
   );
 }
