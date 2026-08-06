@@ -8,6 +8,7 @@ import { ArrowRight, ChevronDown, Menu, Search } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { asset } from "@/Asset/asset";
+import { useSession } from "@/lib/auth-client";
 import {
   Sheet,
   SheetContent,
@@ -43,9 +44,9 @@ function Logo() {
 function GetStartedButton({ className = "" }) {
   return (
     <Button
-      render={<Link href="/get-started" />}
+      render={<Link href="/registration" />}
       nativeButton={false}
-      className={`h-[44px] gap-2 rounded-lg bg-[#0041ff] px-4 text-[15px] font-semibold text-white hover:bg-[#0036d6] lg:h-[52px] lg:px-5 lg:text-base ${className}`}
+      className={`h-11 gap-2 rounded-lg bg-[#0041ff] px-4 text-[15px] font-semibold text-white hover:bg-[#0036d6] lg:h-[52px] lg:px-5 lg:text-base ${className}`}
     >
       Get Started Free
       <ArrowRight className="size-5" />
@@ -53,8 +54,70 @@ function GetStartedButton({ className = "" }) {
   );
 }
 
+function UserAvatar({ name, image, size = 40 }) {
+  const initials = name
+    ?.split(" ")
+    .map((part) => part[0])
+    .join("")
+    .slice(0, 2)
+    .toUpperCase();
+
+  if (image) {
+    return (
+      // External user avatars may come from any host
+      // eslint-disable-next-line @next/next/no-img-element
+      <img
+        src={image}
+        alt={name || "User avatar"}
+        width={size}
+        height={size}
+        className="rounded-full object-cover"
+        style={{ width: size, height: size }}
+      />
+    );
+  }
+
+  return (
+    <span
+      className="flex shrink-0 items-center justify-center rounded-full bg-[#0041ff] font-medium text-white"
+      style={{ width: size, height: size, fontSize: size * 0.35 }}
+      aria-hidden
+    >
+      {initials || "U"}
+    </span>
+  );
+}
+
+function UserMenu({ user, onNavigate }) {
+  if (!user) {
+    return (
+      <>
+      <Link
+        href="/login"
+        onClick={onNavigate}
+        className="text-base font-medium leading-7 text-[#1b263b] transition-opacity hover:opacity-70"
+      >
+        Login
+      </Link>
+      <GetStartedButton />
+      </>
+    );
+  }
+
+  return (
+    <div className="flex items-center gap-2.5" title={user.email}>
+      <UserAvatar name={user.name} image={user.image} size={40} />
+      <span className="max-w-[140px] truncate text-base font-medium leading-7 text-[#1b263b]">
+        {user.name}
+      </span>
+    </div>
+  );
+}
+
 export default function Navbar() {
   const [open, setOpen] = useState(false);
+  const { data: session } = useSession();
+  const user = session?.user;
 
   return (
     <motion.header
@@ -63,7 +126,7 @@ export default function Navbar() {
       transition={{ duration: 0.35, ease: "easeOut" }}
       className="sticky top-0 z-50 w-full border-b border-transparent bg-white"
     >
-      <div className="mx-auto flex h-[72px] max-w-[1440px] items-center justify-between px-4 sm:px-6 md:px-10 lg:h-[87px] lg:px-20">
+      <div className="mx-auto flex h-18 max-w-360 items-center justify-between px-4 sm:px-6 md:px-10 lg:h-[87px] lg:px-20">
         <Logo />
 
         {/* Desktop nav */}
@@ -94,18 +157,21 @@ export default function Navbar() {
             <Search className="size-6" strokeWidth={1.75} />
           </button>
 
-          <Link
-            href="/login"
-            className="text-base font-medium leading-7 text-[#1b263b] transition-opacity hover:opacity-70"
-          >
-            Login
-          </Link>
+          <UserMenu user={user} />
 
-          <GetStartedButton />
         </div>
 
         {/* Mobile / tablet */}
         <div className="flex items-center gap-2 xl:hidden">
+          {user && (
+            <div className="hidden items-center gap-2 sm:flex">
+              <UserAvatar name={user.name} image={user.image} size={36} />
+              <span className="max-w-[100px] truncate text-sm font-medium text-[#1b263b]">
+                {user.name}
+              </span>
+            </div>
+          )}
+
           <GetStartedButton className="hidden sm:inline-flex" />
 
           <Sheet open={open} onOpenChange={setOpen}>
@@ -151,13 +217,7 @@ export default function Navbar() {
                   >
                     <Search className="size-6" strokeWidth={1.75} />
                   </button>
-                  <Link
-                    href="/login"
-                    onClick={() => setOpen(false)}
-                    className="text-base font-medium text-[#1b263b]"
-                  >
-                    Login
-                  </Link>
+                  <UserMenu user={user} onNavigate={() => setOpen(false)} />
                 </div>
                 <GetStartedButton className="w-full sm:hidden" />
               </div>

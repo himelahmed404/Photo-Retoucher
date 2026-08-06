@@ -281,7 +281,7 @@ export default function RegistrationPage() {
           </div>
 
           {/* Illustration panel */}
-          <div className="relative hidden min-h-[520px] flex-1 overflow-hidden rounded-2xl border border-[#0041ff] lg:block lg:min-h-[700px] xl:min-h-[899px]">
+          <div className="relative hidden min-h-130 flex-1 overflow-hidden rounded-2xl border border-[#0041ff] lg:block lg:min-h-175 xl:min-h-full">
             <Image
               src={asset("/Images/Illustration/registration-panel.png")}
               alt="Photo Retoucher workflow — fast turnaround, secure editing, premium quality"
