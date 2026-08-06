@@ -14,10 +14,10 @@ export default function Home() {
       <Services />
       <ServicesGrid />
       <WhyChooseUs />
-      <Testimonials />
-      <PerfectForEveryone />
-      <PricingCalculator/>
-      <FAQ />
+      <Testimonials home={true} />
+      <PerfectForEveryone home={true} />
+      <PricingCalculator home={true} />
+      <FAQ home={true} />
     </main>
   );
 }

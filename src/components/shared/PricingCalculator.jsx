@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
@@ -45,10 +45,24 @@ function StepBadge({ children }) {
   );
 }
 
-export default function PricingCalculator() {
+export default function PricingCalculator({ home }) {
   const [service, setService] = useState(services[0].value);
   const [turnaround, setTurnaround] = useState(turnaroundOptions[0].id);
   const [photoCount, setPhotoCount] = useState(200);
+  const [isHome, setIsHome] = useState(false);
+
+  useEffect(() => {
+    const resolveHome = async () => {
+      try {
+        const resolvedIsHome = await home;
+        setIsHome(resolvedIsHome);
+      } catch (error) {
+        console.error("Failed to resolve home prop:", error);
+      }
+    };
+
+    resolveHome();
+  }, [home]);
 
   const selectedService = services.find((item) => item.value === service);
   const selectedTurnaround = turnaroundOptions.find(
@@ -75,16 +89,18 @@ export default function PricingCalculator() {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.1 }}
       transition={{ duration: 0.4, ease: "easeOut" }}
-      className="relative overflow-hidden bg-[#f3f6fd] py-16 lg:py-[100px]"
+      className={`relative overflow-hidden ${isHome ? "bg-[#f3f6fd]" : " bg-white"} py-16 lg:py-[100px]`}
     >
-      <Image
-        src="/Images/BG/hero-curve-left.svg"
-        alt=""
-        width={218}
-        height={473}
-        className="pointer-events-none absolute right-0 bottom-0 hidden h-[472px] w-auto -scale-x-100 -scale-y-100 lg:block"
-        aria-hidden
-      />
+      {isHome && (
+        <Image
+          src="/Images/BG/hero-curve-left.svg"
+          alt=""
+          width={218}
+          height={473}
+          className="pointer-events-none absolute right-0 bottom-0 hidden h-[472px] w-auto -scale-x-100 -scale-y-100 lg:block"
+          aria-hidden
+        />
+      )}
 
       <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10 lg:px-20">
         <div className="mx-auto flex max-w-[1280px] flex-col items-center gap-10">

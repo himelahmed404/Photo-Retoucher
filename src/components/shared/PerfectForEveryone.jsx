@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
@@ -28,23 +29,40 @@ const audiences = [
   },
 ];
 
-export default function PerfectForEveryone() {
+export default function PerfectForEveryone({ home }) {
+  const [isHome, setIsHome] = useState(false);
+
+  useEffect(() => {
+    const resolveHome = async () => {
+      try {
+        const resolvedIsHome = await home;
+        setIsHome(resolvedIsHome);
+      } catch (error) {
+        console.error("Failed to resolve home prop:", error);
+      }
+    };
+
+    resolveHome();
+  }, [home]);
+
   return (
     <motion.section
       initial={{ opacity: 0, y: 12 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.1 }}
       transition={{ duration: 0.4, ease: "easeOut" }}
-      className="relative overflow-hidden bg-[#f3f6fd] py-16 lg:py-[100px]"
+      className={`relative overflow-hidden ${!isHome ? "bg-white" : "bg-[#f3f6fd]"} py-16 lg:py-[100px]`}
     >
-      <Image
-        src="/Images/BG/hero-curve-left.svg"
-        alt=""
-        width={218}
-        height={473}
-        className="pointer-events-none absolute bottom-0 left-0 hidden h-[472px] w-auto lg:block"
-        aria-hidden
-      />
+      {isHome && (
+        <Image
+          src="/Images/BG/hero-curve-left.svg"
+          alt=""
+          width={218}
+          height={473}
+          className="pointer-events-none absolute bottom-0 left-0 hidden h-118 w-auto lg:block"
+          aria-hidden
+        />
+      )}
 
       <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10 lg:px-20">
         <div className="mx-auto flex max-w-[1286px] flex-col items-center gap-[60px]">
