@@ -1,36 +1,78 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Photo Retoucher
+
+Marketing site for a professional image editing service — clipping paths, background removal, retouching, and more. Built from a Figma design with a pricing calculator, portfolio, blog, and auth.
+
+**Live:** [https://photo-retoucher.vercel.app/](https://photo-retoucher.vercel.app/)
+
+## Features
+
+- Landing page with hero, services, testimonials, FAQ, and pricing calculator
+- Service catalog and service detail pages
+- Portfolio, How it works, Blog, Contact, and Privacy pages
+- Login and registration (Better Auth + MongoDB)
+- Before/after image sliders and responsive layout
+
+## Tech Stack
+
+- **Next.js 16** (App Router)
+- **React 19**
+- **Tailwind CSS v4** + **shadcn/ui**
+- **Framer Motion**
+- **Better Auth** + **MongoDB**
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### Environment variables
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Create a `.env` file in the project root:
 
-## Learn More
+```env
+MONGO_URI=your_mongodb_connection_string
+NEXT_PUBLIC_BETTER_AUTH_URL=http://localhost:3000
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Scripts
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Command       | Description              |
+| ------------- | ------------------------ |
+| `npm run dev` | Start development server |
+| `npm run build` | Production build       |
+| `npm start`   | Run production server    |
+| `npm run lint` | Run ESLint              |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Project Structure
 
-## Deploy on Vercel
+```
+src/
+├── app/                 # Routes (pages + API)
+│   ├── (auth)/          # Login, registration
+│   ├── (main)/          # Services, portfolio, blog, etc.
+│   └── api/auth/        # Better Auth handlers
+├── components/          # UI by page (landing, services, shared, …)
+├── lib/                 # Auth helpers, utilities
+└── Asset/               # Images and JSON data
+public/                  # Static assets and data
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Pages
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Path            | Description              |
+| --------------- | ------------------------ |
+| `/`             | Landing page             |
+| `/services`     | Services catalog         |
+| `/services/[id]`| Service details          |
+| `/portfolio`    | Portfolio                |
+| `/how-it-works` | Process steps            |
+| `/blog`         | Blog listing             |
+| `/blog/[id]`    | Blog post                |
+| `/contact`      | Contact form / info      |
+| `/login`        | Sign in                  |
+| `/registration` | Sign up                  |
+| `/privacy`      | Privacy policy           |
