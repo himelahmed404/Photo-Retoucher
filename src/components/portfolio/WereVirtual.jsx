@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import { motion } from "framer-motion";
 
 import BeforeAfterSlider from "@/components/shared/BeforeAfterSlider";
-import portfolioData from "../../../public/data/portfolio.json";
+import portfolioData from "@/Asset/data/portfolio.json";
 
 const { categories, items } = portfolioData;
 

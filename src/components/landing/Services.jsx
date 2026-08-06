@@ -2,21 +2,22 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
+import { asset } from "@/Asset/asset";
 
 const features = [
   {
     title: "Fast Turnaround",
-    icon: "/Images/Icons/rocket.svg",
+    icon: asset("/Images/Icons/rocket.svg"),
     lines: ["Get your edited image within 6-24 hours.", "Rush Delivery available."],
   },
   {
     title: "Pixel-Perfect Quality",
-    icon: "/Images/Icons/checkmark-badge.svg",
+    icon: asset("/Images/Icons/checkmark-badge.svg"),
     lines: ["Get your edited image within 6-24 hours.", "Rush Delivery available."],
   },
   {
     title: "24/7 Support",
-    icon: "/Images/Icons/support-headset.svg",
+    icon: asset("/Images/Icons/support-headset.svg"),
     lines: ["Get your edited image within 6-24 hours.", "Rush Delivery available."],
   },
 ];
@@ -27,17 +28,18 @@ function ServicesVisual() {
   return (
     <div className="relative w-full pl-6 sm:pl-10 lg:h-[705px] lg:w-[697px] lg:shrink-0 lg:pl-[71px]">
       <Image
-        src="/Images/Illustration/services-dashed-arrow.svg"
+        src={asset("/Images/Illustration/services-dashed-arrow.svg")}
         alt=""
         width={58}
         height={300}
+        style={{ width: "auto" }}
         className="pointer-events-none absolute top-[194px] left-[26px] hidden lg:block"
         aria-hidden
       />
 
       <div className="relative aspect-[626/705] w-full overflow-hidden rounded-2xl">
         <Image
-          src="/Images/Product/services-photographer.png"
+          src={asset("/Images/Product/services-photographer.png")}
           alt="Photographer shooting white sneakers in a studio"
           fill
           className="object-cover"
@@ -53,7 +55,7 @@ function ServicesVisual() {
       <div className="absolute bottom-4 left-0 w-[180px] rounded-2xl border-4 border-black/60 bg-white p-3 lg:bottom-[34px] lg:left-[-24px] lg:w-[240px]">
         <div className="relative h-[117px] overflow-hidden lg:h-[156px]">
           <Image
-            src="/Images/Product/services-bg-removed.png"
+            src={asset("/Images/Product/services-bg-removed.png")}
             alt="Sneaker with its background removed"
             fill
             className="object-cover"
@@ -65,7 +67,7 @@ function ServicesVisual() {
             Background Remove
           </p>
           <Image
-            src="/Images/Icons/check-circle-green.svg"
+            src={asset("/Images/Icons/check-circle-green.svg")}
             alt=""
             width={24}
             height={24}
@@ -84,7 +86,7 @@ function PriceCard() {
       <div className="flex items-center gap-5">
         <div className="flex size-16 shrink-0 items-center justify-center rounded-full bg-[#0041ff]">
           <Image
-            src="/Images/Icons/price-badge.svg"
+            src={asset("/Images/Icons/price-badge.svg")}
             alt=""
             width={46}
             height={46}
@@ -106,7 +108,7 @@ function PriceCard() {
         {pricePerks.map((perk) => (
           <li key={perk} className="flex items-center gap-2.5">
             <Image
-              src="/Images/Icons/check-circle-blue.svg"
+              src={asset("/Images/Icons/check-circle-blue.svg")}
               alt=""
               width={16}
               height={16}
@@ -133,10 +135,11 @@ export default function Services() {
       className="relative overflow-hidden bg-[#f3f6fd] py-16 lg:py-[100px]"
     >
       <Image
-        src="/Images/BG/hero-curve-left.svg"
+        src={asset("/Images/BG/hero-curve-left.svg")}
         alt=""
         width={218}
         height={473}
+        style={{ width: "auto" }}
         className="pointer-events-none absolute top-0 right-0 hidden h-[280px] w-auto rotate-180 lg:block xl:h-[472px]"
         aria-hidden
       />

@@ -2,6 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, User } from "lucide-react";
 
+import { asset } from "@/Asset/asset";
+
 export default function BlogCard({
   title,
   author,
@@ -15,7 +17,7 @@ export default function BlogCard({
     <article className="flex h-full flex-col overflow-hidden rounded-2xl bg-[#f3f4f6] font-roboto">
       <Link href={href} className="relative block aspect-405/228 w-full shrink-0 overflow-hidden rounded-t-lg">
         <Image
-          src={image}
+          src={asset(image)}
           alt={title}
           fill
           className="object-cover"

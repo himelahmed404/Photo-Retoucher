@@ -5,6 +5,7 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 
 import TestimonialCard from "@/components/shared/TestimonialCard";
+import { asset } from "@/Asset/asset";
 
 const testimonials = [
   {
@@ -14,8 +15,8 @@ const testimonials = [
       "Dutch Design Studio has been a game-changer for our business! Claiming our profile was simple, boosted our online presence significantly. The platform makes managing customer reviews, plus the subscription options provide great value.",
     reviewerName: "John Jack",
     reviewerRole: "CEO",
-    companyLogo: "/Images/Clients/testimonial-company.png",
-    reviewerAvatar: "/Images/Clients/testimonial-reviewer.png",
+    companyLogo: asset("/Images/Clients/testimonial-company.png"),
+    reviewerAvatar: asset("/Images/Clients/testimonial-reviewer.png"),
   },
   {
     company: "Dutch Design Studio",
@@ -24,8 +25,8 @@ const testimonials = [
       "Dutch Design Studio has been a game-changer for our business! Claiming our profile was simple, boosted our online presence significantly. The platform makes managing customer reviews, plus the subscription options provide great value.",
     reviewerName: "John Jack",
     reviewerRole: "CEO",
-    companyLogo: "/Images/Clients/testimonial-company.png",
-    reviewerAvatar: "/Images/Clients/testimonial-reviewer.png",
+    companyLogo: asset("/Images/Clients/testimonial-company.png"),
+    reviewerAvatar: asset("/Images/Clients/testimonial-reviewer.png"),
   },
   {
     company: "Dutch Design Studio",
@@ -34,8 +35,8 @@ const testimonials = [
       "Dutch Design Studio has been a game-changer for our business! Claiming our profile was simple, boosted our online presence significantly. The platform makes managing customer reviews, plus the subscription options provide great value.",
     reviewerName: "John Jack",
     reviewerRole: "CEO",
-    companyLogo: "/Images/Clients/testimonial-company.png",
-    reviewerAvatar: "/Images/Clients/testimonial-reviewer.png",
+    companyLogo: asset("/Images/Clients/testimonial-company.png"),
+    reviewerAvatar: asset("/Images/Clients/testimonial-reviewer.png"),
   },
 ];
 
@@ -70,10 +71,10 @@ export default function Testimonials({ home }) {
       {
         isHome && (
           <Image
-            src="/Images/BG/hero-curve-left.svg"
+            src={asset("/Images/BG/hero-curve-left.svg")}
             alt=""
             width={218}
-            height={473}
+            height={472}
             className="pointer-events-none absolute right-0 bottom-0 hidden h-[472px] w-auto -scale-x-100 -scale-y-100 lg:block"
             aria-hidden
           />
@@ -141,7 +142,7 @@ export default function Testimonials({ home }) {
                 </div>
 
                 <Image
-                  src="/Images/Illustration/testimonial-dots.svg"
+                  src={asset("/Images/Illustration/testimonial-dots.svg")}
                   alt=""
                   width={150}
                   height={19}

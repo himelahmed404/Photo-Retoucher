@@ -7,6 +7,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, ChevronDown, Minus, Plus } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import { asset } from "@/Asset/asset";
 
 const services = [
   {
@@ -93,13 +94,14 @@ export default function PricingCalculator({ home }) {
     >
       {isHome && (
         <Image
-          src="/Images/BG/hero-curve-left.svg"
-          alt=""
-          width={218}
-          height={473}
-          className="pointer-events-none absolute right-0 bottom-0 hidden h-[472px] w-auto -scale-x-100 -scale-y-100 lg:block"
-          aria-hidden
-        />
+        src={asset("/Images/BG/hero-curve-left.svg")}
+        alt=""
+        width={218}
+        height={473}
+        style={{ width: "auto" }}
+        className="pointer-events-none absolute right-0 bottom-0 hidden h-[473px] w-auto -scale-x-100 -scale-y-100 lg:block"
+        aria-hidden
+      />
       )}
 
       <div className="relative mx-auto max-w-[1440px] px-4 sm:px-6 md:px-10 lg:px-20">
@@ -185,7 +187,7 @@ export default function PricingCalculator({ home }) {
                         )}
                         <span className="flex size-[35px] items-center justify-center rounded-full bg-[#d3e1ff] p-2.5">
                           <Image
-                            src="/Images/Icons/clock-power.svg"
+                            src={asset("/Images/Icons/clock-power.svg")}
                             alt=""
                             width={15}
                             height={15}
@@ -269,7 +271,7 @@ export default function PricingCalculator({ home }) {
                   <div className="flex items-start gap-3.5">
                     <span className="flex shrink-0 items-center justify-center rounded-full bg-[#d3e1ff] p-2.5">
                       <Image
-                        src="/Images/Icons/discount.svg"
+                        src={asset("/Images/Icons/discount.svg")}
                         alt=""
                         width={24}
                         height={24}
@@ -353,10 +355,11 @@ export default function PricingCalculator({ home }) {
 
                 <div className="flex items-center gap-1.5">
                   <Image
-                    src="/Images/Icons/secure-badge.svg"
+                    src={asset("/Images/Icons/secure-badge.svg")}
                     alt=""
                     width={12}
                     height={14}
+                    style={{ width: "auto" }}
                     className="size-3 shrink-0"
                     aria-hidden
                   />

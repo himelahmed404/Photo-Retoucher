@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import DetailGallery from "@/components/services/DetailGallery";
 import DetailHero from "@/components/services/DetailHero";
 import DetailProcess from "@/components/services/DetailProcess";
-import servicesData from "../../../../public/data/data.json";
+import servicesData from "@/Asset/data/data.json";
 import PricingCalculator from "@/components/shared/PricingCalculator";
 import PerfectForEveryone from "@/components/shared/PerfectForEveryone";
 import Testimonials from "@/components/shared/Testimonials";

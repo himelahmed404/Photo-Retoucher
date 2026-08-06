@@ -4,45 +4,46 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 
 import BenefitCard from "@/components/landing/BenefitCard";
+import { asset } from "@/Asset/asset";
 
 const benefits = [
   {
     title: "Edited by hand",
     description:
       "Every edit is done by a professional retouches, not a machine, for a complete control and the cleanest edges.",
-    icon: "/Images/Illustration/benefit-edited-by-hand.webp",
+    icon: asset("/Images/Illustration/benefit-edited-by-hand.webp"),
   },
   {
     title: "Pixel perfect results",
     description:
       "Our designers can handle even the most complex cutouts — no straight polygonal lasso lines where they shouldn\u2019t be.",
-    icon: "/Images/Illustration/benefit-pixel-perfect.webp",
+    icon: asset("/Images/Illustration/benefit-pixel-perfect.webp"),
   },
   {
     title: "24/7 support",
     description:
       "Your dedicated customer support team is ready to help, whenever you need us.",
-    icon: "/Images/Illustration/benefit-support-24-7.webp",
+    icon: asset("/Images/Illustration/benefit-support-24-7.webp"),
     staggered: true,
   },
   {
     title: "6-hour turnaround",
     description:
       "Get your images back in as little as six hours, even if you have thousands of shots to get through.",
-    icon: "/Images/Illustration/benefit-turnaround-6h.webp",
+    icon: asset("/Images/Illustration/benefit-turnaround-6h.webp"),
   },
   {
     title: "Under budget",
     description:
       "Edits start at just $0.25 per image, way less than it would cost to do it in-house.",
-    icon: "/Images/Illustration/benefit-under-budget.webp",
+    icon: asset("/Images/Illustration/benefit-under-budget.webp"),
     link: { href: "/pricing", label: "view our pricing options" },
   },
   {
     title: "Every format",
     description:
       "Get consistent, quality images in every format you need.",
-    icon: "/Images/Illustration/benefit-every-format.webp",
+    icon: asset("/Images/Illustration/benefit-every-format.webp"),
     staggered: true,
   },
 ];
@@ -57,10 +58,10 @@ export default function WhyChooseUs() {
       className="relative overflow-hidden bg-[#f3f6fd] py-16 lg:py-[100px]"
     >
       <Image
-        src="/Images/BG/hero-curve-left.svg"
+        src={asset("/Images/BG/hero-curve-left.svg")}
         alt=""
         width={218}
-        height={473}
+        height={472}
         className="pointer-events-none absolute top-0 left-0 hidden h-[472px] w-auto -scale-y-100 lg:block"
         aria-hidden
       />

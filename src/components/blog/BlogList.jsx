@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 
 import BlogCard from "@/components/blog/BlogCard";
-import blogsData from "../../../public/data/blogs.json";
+import blogsData from "@/Asset/data/blogs.json";
 
 const { categories, posts, postsPerPage } = blogsData;
 

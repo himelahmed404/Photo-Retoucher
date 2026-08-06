@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
+import { asset } from "@/Asset/asset";
 
 const perks = ["Bulk Upload", "Secure & Safe", "All file formats supports"];
 
@@ -34,7 +35,7 @@ export default function Step2() {
               {perks.map((perk) => (
                 <li key={perk} className="flex items-center gap-2.5">
                   <Image
-                    src="/Images/Icons/check-circle-blue.svg"
+                    src={asset("/Images/Icons/check-circle-blue.svg")}
                     alt=""
                     width={16}
                     height={16}
@@ -50,7 +51,7 @@ export default function Step2() {
           {/* Right — illustration */}
           <div className="relative aspect-[600/436] w-full max-w-[600px] shrink-0">
             <Image
-              src="/Images/Illustration/how-it-works-step2.png"
+              src={asset("/Images/Illustration/how-it-works-step2.png")}
               alt="Turnaround time options: 6 hrs, 12 hrs, and 24 hrs"
               fill
               className="object-contain"

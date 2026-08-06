@@ -1,8 +1,10 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { motion } from "framer-motion";
 
+import servicesData from "@/Asset/data/data.json";
+import { asset } from "@/Asset/asset";
 import ServiceListCard from "@/components/services/ServiceListCard";
 
 /** Resolve before/after image paths from service slug / imageSlug. */
@@ -11,64 +13,23 @@ function getServiceImages(service) {
 
   if (key.startsWith("services-hero-")) {
     return {
-      beforeSrc: `/Images/Product/${key}-before.webp`,
-      afterSrc: `/Images/Product/${key}-after.webp`,
+      beforeSrc: asset(`/Images/Product/${key}-before.webp`),
+      afterSrc: asset(`/Images/Product/${key}-after.webp`),
     };
   }
 
   return {
-    beforeSrc: `/Images/Product/service-${key}-before.webp`,
-    afterSrc: `/Images/Product/service-${key}-after.webp`,
+    beforeSrc: asset(`/Images/Product/service-${key}-before.webp`),
+    afterSrc: asset(`/Images/Product/service-${key}-after.webp`),
   };
 }
 
 export default function ServicesCatalog() {
-  const [data, setData] = useState(null);
-  const [activeCategory, setActiveCategory] = useState("All");
-  const [error, setError] = useState(null);
+  const [activeCategory, setActiveCategory] = useState(
+    servicesData.categories?.[0] ?? "All",
+  );
 
-  useEffect(() => {
-    let cancelled = false;
-
-    async function loadData() {
-      try {
-        const res = await fetch("/data/data.json");
-        if (!res.ok) throw new Error("Failed to load services data");
-        const json = await res.json();
-        if (!cancelled) {
-          setData(json);
-          setActiveCategory(json.categories?.[0] ?? "All");
-        }
-      } catch (err) {
-        if (!cancelled) {
-          setError(err.message || "Something went wrong");
-        }
-      }
-    }
-
-    loadData();
-    return () => {
-      cancelled = true;
-    };
-  }, []);
-
-  if (error) {
-    return (
-      <section className="bg-white py-16">
-        <p className="text-center text-[#4c515b]">{error}</p>
-      </section>
-    );
-  }
-
-  if (!data) {
-    return (
-      <section className="bg-white py-16 lg:py-20">
-        <p className="text-center text-[#4c515b]">Loading services…</p>
-      </section>
-    );
-  }
-
-  const { categories, services } = data;
+  const { categories, services } = servicesData;
 
   const filteredServices =
     activeCategory === "All"

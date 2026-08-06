@@ -2,25 +2,26 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
+import { asset } from "@/Asset/asset";
 
 const steps = [
   {
     number: "01",
-    icon: "/Images/Icons/process-upload.svg",
+    icon: asset("/Images/Icons/process-upload.svg"),
     title: "Order your edits",
     description:
       "Upload your images, let us know what you need, and get a clear, budget-friendly price instantly",
   },
   {
     number: "02",
-    icon: "/Images/Icons/process-edit-icon.png",
+    icon: asset("/Images/Icons/process-edit-icon.png"),
     title: "Our experts edit your images",
     description:
       "Our professional designers carefully edit your images by hand with maximum precision",
   },
   {
     number: "03",
-    icon: "/Images/Icons/process-clock.svg",
+    icon: asset("/Images/Icons/process-clock.svg"),
     title: "Get your images back fast",
     description:
       "Receive polished, ready-to-use images quickly — with rush delivery available when you need it",
@@ -51,7 +52,7 @@ function UploadCard() {
       </div>
       <div className="flex flex-col items-center gap-1.5 pt-5">
         <Image
-          src="/Images/Icons/process-upload.svg"
+          src={asset("/Images/Icons/process-upload.svg")}
           alt=""
           width={46}
           height={46}
@@ -70,7 +71,7 @@ function EditCard() {
   return (
     <div className="relative z-10 h-[150px] w-[222px] shrink-0 overflow-hidden rounded-lg border-2 border-white shadow-sm">
       <Image
-        src="/Images/Product/process-edit-preview.webp"
+        src={asset("/Images/Product/process-edit-preview.webp")}
         alt="Before and after editing example"
         fill
         className="object-cover"
@@ -84,7 +85,7 @@ function CompletedCard() {
   return (
     <div className="relative z-10 flex h-[150px] w-[222px] shrink-0 flex-col items-center justify-center gap-1.5 rounded-lg border border-black/25 bg-white">
       <Image
-        src="/Images/Icons/process-check-filled.svg"
+        src={asset("/Images/Icons/process-check-filled.svg")}
         alt=""
         width={50}
         height={50}

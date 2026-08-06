@@ -8,11 +8,12 @@ import { Check, Eye, EyeOff } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { authClient } from "@/lib/auth-client";
+import { asset } from "@/Asset/asset";
 
 const socialProviders = [
-  { name: "Google", src: "/Images/Social/google.png", href: "#" },
-  { name: "Facebook", src: "/Images/Social/facebook-auth.png", href: "#" },
-  { name: "Apple", src: "/Images/Social/apple.png", href: "#" },
+  { name: "Google", src: asset("/Images/Social/google.png"), href: "#" },
+  { name: "Facebook", src: asset("/Images/Social/facebook-auth.png"), href: "#" },
+  { name: "Apple", src: asset("/Images/Social/apple.png"), href: "#" },
 ];
 
 const fieldClassName =
@@ -50,18 +51,18 @@ export default function LoginPage() {
       className="relative flex flex-1 overflow-hidden bg-white"
     >
       <Image
-        src="/Images/BG/hero-curve-left.svg"
+        src={asset("/Images/BG/hero-curve-left.svg")}
         alt=""
         width={218}
-        height={473}
+        height={472}
         className="pointer-events-none absolute bottom-0 left-0 hidden h-[280px] w-auto lg:block xl:h-[400px]"
         aria-hidden
       />
       <Image
-        src="/Images/BG/hero-curve-left.svg"
+        src={asset("/Images/BG/hero-curve-left.svg")}
         alt=""
         width={218}
-        height={473}
+        height={472}
         className="pointer-events-none absolute top-0 right-0 hidden h-[280px] w-auto rotate-180 lg:block xl:h-[400px]"
         aria-hidden
       />
@@ -72,7 +73,7 @@ export default function LoginPage() {
           <div className="w-full shrink-0 rounded-2xl border border-[#0041ff] bg-white p-6 sm:p-8 lg:max-w-[570px] lg:p-10">
             <div className="mx-auto flex w-full max-w-[490px] flex-col items-center gap-8 lg:gap-10">
               <Image
-                src="/Images/logo.svg"
+                src={asset("/Images/logo.svg")}
                 alt="Photo Retoucher"
                 width={145}
                 height={63}
@@ -230,7 +231,7 @@ export default function LoginPage() {
           {/* Illustration panel */}
           <div className="relative hidden min-h-[480px] flex-1 overflow-hidden rounded-2xl border border-[#0041ff] lg:block lg:min-h-[600px] xl:min-h-[691px]">
             <Image
-              src="/Images/Illustration/login-panel.png"
+              src={asset("/Images/Illustration/login-panel.png")}
               alt="Photo Retoucher workflow — secure, fast, and premium quality editing"
               fill
               className="object-cover object-center"

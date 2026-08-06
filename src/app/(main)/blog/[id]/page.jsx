@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import DetailContent from "@/components/blog/DetailContent";
 import DetailHero from "@/components/blog/DetailHero";
 import RelatedPosts from "@/components/blog/RelatedPosts";
-import blogsData from "../../../../public/data/blogs.json";
+import blogsData from "@/Asset/data/blogs.json";
 
 export function generateStaticParams() {
   return blogsData.posts.map((post) => ({

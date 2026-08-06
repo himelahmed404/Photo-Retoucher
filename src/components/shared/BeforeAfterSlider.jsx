@@ -2,6 +2,7 @@
 
 import { useRef, useState } from "react";
 import Image from "next/image";
+import { asset } from "@/Asset/asset";
 
 export default function BeforeAfterSlider({
   beforeSrc,
@@ -17,6 +18,8 @@ export default function BeforeAfterSlider({
   const ref = useRef(null);
   const [pos, setPos] = useState(50);
   const dragging = useRef(false);
+  const resolvedBefore = asset(beforeSrc);
+  const resolvedAfter = asset(afterSrc);
 
   const frame = compact ? "rounded-[9px] border" : "rounded-2xl border-2";
   const badge = compact
@@ -64,7 +67,7 @@ export default function BeforeAfterSlider({
       }
     >
       <Image
-        src={afterSrc}
+        src={resolvedAfter}
         alt={afterAlt}
         fill
         className="object-cover"
@@ -77,7 +80,7 @@ export default function BeforeAfterSlider({
         style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}
       >
         <Image
-          src={beforeSrc}
+          src={resolvedBefore}
           alt={beforeAlt}
           fill
           className="object-cover"
@@ -106,7 +109,7 @@ export default function BeforeAfterSlider({
           className={`absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 ${compact ? "size-4" : "size-[42px]"}`}
         >
           <Image
-            src="/Images/Icons/slider-handle.svg"
+            src={asset("/Images/Icons/slider-handle.svg")}
             alt=""
             fill
             className="object-contain"

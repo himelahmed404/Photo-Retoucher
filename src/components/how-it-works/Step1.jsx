@@ -2,15 +2,16 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
+import { asset } from "@/Asset/asset";
 
 const fileTypes = ["JPG (Preferred)", "PNG", "PSD", "DNG", "PDF", "RAW"];
 
 const thumbs = [
-  "/Images/Product/how-it-works/step1-thumb-1.png",
-  "/Images/Product/how-it-works/step1-thumb-2.png",
-  "/Images/Product/how-it-works/step1-thumb-3.png",
-  "/Images/Product/how-it-works/step1-thumb-4.png",
-  "/Images/Product/how-it-works/step1-thumb-5.png",
+  asset("/Images/Product/how-it-works/step1-thumb-1.png"),
+  asset("/Images/Product/how-it-works/step1-thumb-2.png"),
+  asset("/Images/Product/how-it-works/step1-thumb-3.png"),
+  asset("/Images/Product/how-it-works/step1-thumb-4.png"),
+  asset("/Images/Product/how-it-works/step1-thumb-5.png"),
 ];
 
 const perks = ["Bulk Upload", "Secure & Safe", "All file formats supports"];
@@ -51,7 +52,7 @@ export default function Step1() {
 
               <div className="flex size-[72px] items-center justify-center rounded-full bg-white sm:size-[88px]">
                 <Image
-                  src="/Images/Icons/upload-cloud.svg"
+                  src={asset("/Images/Icons/upload-cloud.svg")}
                   alt=""
                   width={40}
                   height={36}
@@ -134,7 +135,7 @@ export default function Step1() {
             {perks.map((perk) => (
               <li key={perk} className="flex items-center gap-2.5">
                 <Image
-                  src="/Images/Icons/check-circle-blue.svg"
+                  src={asset("/Images/Icons/check-circle-blue.svg")}
                   alt=""
                   width={16}
                   height={16}

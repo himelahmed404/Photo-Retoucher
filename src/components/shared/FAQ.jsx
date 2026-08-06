@@ -7,6 +7,7 @@ import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 
 import FaqItem from "@/components/shared/FaqItem";
+import { asset } from "@/Asset/asset";
 
 const faqs = [
   {
@@ -63,10 +64,10 @@ export default function FAQ({ home }) {
     >
       {isHome && (
         <Image
-          src="/Images/BG/hero-curve-left.svg"
+          src={asset("/Images/BG/hero-curve-left.svg")}
           alt=""
           width={218}
-          height={473}
+          height={472}
           className="pointer-events-none absolute bottom-0 left-0 hidden h-[472px] w-auto lg:block"
           aria-hidden
         />
@@ -81,7 +82,7 @@ export default function FAQ({ home }) {
               </p>
 
               <Image
-                src="/Images/Illustration/faq-deco.svg"
+                src={asset("/Images/Illustration/faq-deco.svg")}
                 alt=""
                 width={89}
                 height={84}
@@ -109,7 +110,7 @@ export default function FAQ({ home }) {
             <div className="flex max-w-[343px] items-start gap-5 rounded-lg border border-[#0041ff] bg-[#0041ff]/25 p-4">
               <div className="flex size-16 shrink-0 items-center justify-center rounded-full bg-white">
                 <Image
-                  src="/Images/Icons/faq-security.svg"
+                  src={asset("/Images/Icons/faq-security.svg")}
                   alt=""
                   width={46}
                   height={46}

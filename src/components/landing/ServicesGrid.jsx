@@ -7,6 +7,7 @@ import { ArrowRight } from "lucide-react";
 
 import ServiceCard from "@/components/landing/ServiceCard";
 import { Button } from "@/components/ui/button";
+import { asset } from "@/Asset/asset";
 
 const description =
   "Enhance property photos with sky replacement, color correction";
@@ -32,18 +33,18 @@ export default function ServicesGrid() {
       className="relative overflow-hidden bg-[#f3f6fd] py-16 lg:py-[100px]"
     >
       <Image
-        src="/Images/BG/hero-curve-left.svg"
+        src={asset("/Images/BG/hero-curve-left.svg")}
         alt=""
         width={218}
-        height={473}
+        height={472}
         className="pointer-events-none absolute top-0 left-0 hidden h-[472px] w-auto -scale-y-100 lg:block"
         aria-hidden
       />
       <Image
-        src="/Images/BG/hero-curve-left.svg"
+        src={asset("/Images/BG/hero-curve-left.svg")}
         alt=""
         width={218}
-        height={473}
+        height={472}
         className="pointer-events-none absolute right-0 bottom-0 hidden h-[472px] w-auto -scale-x-100 lg:block"
         aria-hidden
       />
@@ -79,8 +80,8 @@ export default function ServicesGrid() {
                 title={service.title}
                 description={description}
                 href={`/services/${service.slug}`}
-                beforeSrc={`/Images/Product/service-${service.slug}-before.webp`}
-                afterSrc={`/Images/Product/service-${service.slug}-after.webp`}
+                beforeSrc={asset(`/Images/Product/service-${service.slug}-before.webp`)}
+                afterSrc={asset(`/Images/Product/service-${service.slug}-after.webp`)}
               />
             ))}
           </div>

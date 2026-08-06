@@ -6,6 +6,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, Home } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import { asset } from "@/Asset/asset";
 
 const helpfulLinks = [
   { label: "Our Services", href: "/services" },
@@ -23,7 +24,7 @@ export default function NotFound() {
       className="relative flex flex-1 overflow-hidden bg-[#f3f6fd]"
     >
       <Image
-        src="/Images/BG/hero-curve-left.svg"
+        src={asset("/Images/BG/hero-curve-left.svg")}
         alt=""
         width={218}
         height={473}
@@ -51,7 +52,7 @@ export default function NotFound() {
             </h1>
 
             <Image
-              src="/Images/Illustration/hero-underline.svg"
+              src={asset("/Images/Illustration/hero-underline.svg")}
               alt=""
               width={200}
               height={10}

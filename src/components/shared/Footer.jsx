@@ -6,6 +6,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, Mail, MapPin, Phone, Shield } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import { asset } from "@/Asset/asset";
 
 const companyLinks = [
   { label: "About", href: "/about" },
@@ -43,22 +44,22 @@ const socialLinks = [
   {
     label: "Facebook",
     href: "#",
-    src: "/Images/Social/facebook.svg",
+    src: asset("/Images/Social/facebook.svg"),
   },
   {
     label: "Instagram",
     href: "#",
-    src: "/Images/Social/instagram.svg",
+    src: asset("/Images/Social/instagram.svg"),
   },
   {
     label: "Pinterest",
     href: "#",
-    src: "/Images/Social/pinterest.svg",
+    src: asset("/Images/Social/pinterest.svg"),
   },
   {
     label: "LinkedIn",
     href: "#",
-    src: "/Images/Social/linkedin.svg",
+    src: asset("/Images/Social/linkedin.svg"),
   },
 ];
 
@@ -112,7 +113,7 @@ function FooterCta() {
     <div className="relative overflow-hidden rounded-2xl bg-[#23178b]">
       {/* Decorative blur graphics */}
       <Image
-        src="/Images/BG/cta-deco-left.png"
+        src={asset("/Images/BG/cta-deco-left.png")}
         alt=""
         width={598}
         height={626}
@@ -120,7 +121,7 @@ function FooterCta() {
         aria-hidden
       />
       <Image
-        src="/Images/BG/cta-deco-right.png"
+        src={asset("/Images/BG/cta-deco-right.png")}
         alt=""
         width={509}
         height={484}
@@ -138,7 +139,7 @@ function FooterCta() {
               Our Editing.
             </p>
             <Image
-              src="/Images/Illustration/cta-script-underline.svg"
+              src={asset("/Images/Illustration/cta-script-underline.svg")}
               alt=""
               width={101}
               height={15}
@@ -199,7 +200,7 @@ export default function Footer() {
     >
       {/* Decorative side curves */}
       <Image
-        src="/Images/BG/footer-curve-left.svg"
+        src={asset("/Images/BG/footer-curve-left.svg")}
         alt=""
         width={218}
         height={473}
@@ -207,7 +208,7 @@ export default function Footer() {
         aria-hidden
       />
       <Image
-        src="/Images/BG/footer-curve-right.svg"
+        src={asset("/Images/BG/footer-curve-right.svg")}
         alt=""
         width={218}
         height={473}
@@ -227,7 +228,7 @@ export default function Footer() {
               className="relative h-[64px] w-[148px] shrink-0 sm:h-[80px] sm:w-[184px] lg:h-[94px] lg:w-[217px]"
             >
               <Image
-                src="/Images/logo.svg"
+                src={asset("/Images/logo.svg")}
                 alt="Photo Retoucher"
                 fill
                 className="object-contain object-left"

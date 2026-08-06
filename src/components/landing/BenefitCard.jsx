@@ -1,6 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 
+import { asset } from "@/Asset/asset";
+
 export default function BenefitCard({
   title,
   description,
@@ -16,7 +18,7 @@ export default function BenefitCard({
     >
       <div className="relative size-[174px] shrink-0">
         <Image
-          src={iconSrc}
+          src={asset(iconSrc)}
           alt=""
           fill
           className="object-contain"

@@ -7,6 +7,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, ChevronDown, Menu, Search } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import { asset } from "@/Asset/asset";
 import {
   Sheet,
   SheetContent,
@@ -29,7 +30,7 @@ function Logo() {
   return (
     <Link href="/" className="relative h-12 w-27.5 shrink-0 lg:h-15.75 lg:w-[145px]">
       <Image
-        src="/Images/logo.svg"
+        src={asset("/Images/logo.svg")}
         alt="Photo Retoucher"
         fill
         className="object-contain object-left"

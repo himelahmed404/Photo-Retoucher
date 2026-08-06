@@ -7,15 +7,16 @@ import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 
 import BeforeAfterSlider from "@/components/shared/BeforeAfterSlider";
 import { Button } from "@/components/ui/button";
-import servicesData from "../../../public/data/data.json";
+import servicesData from "@/Asset/data/data.json";
+import { asset } from "@/Asset/asset";
 
 const services = servicesData.services;
 
 function getImages(service) {
   const key = service.imageSlug || service.slug;
   return {
-    before: `/Images/Product/service-${key}-before.webp`,
-    after: `/Images/Product/service-${key}-after.webp`,
+    before: asset(`/Images/Product/service-${key}-before.webp`),
+    after: asset(`/Images/Product/service-${key}-after.webp`),
   };
 }
 

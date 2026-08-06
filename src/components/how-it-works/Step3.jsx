@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
+import { asset } from "@/Asset/asset";
 
 export default function Step3() {
   return (
@@ -15,7 +16,7 @@ export default function Step3() {
         {/* Left — illustration */}
         <div className="relative aspect-[600/340] w-full max-w-[600px] shrink-0 overflow-hidden rounded-3xl">
           <Image
-            src="/Images/Illustration/how-it-works-step3.png"
+            src={asset("/Images/Illustration/how-it-works-step3.png")}
             alt="Add additional comments and order details"
             fill
             className="object-cover"

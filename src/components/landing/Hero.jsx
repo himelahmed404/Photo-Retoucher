@@ -7,35 +7,36 @@ import { ArrowRight } from "lucide-react";
 
 import BeforeAfterSlider from "@/components/shared/BeforeAfterSlider";
 import { Button } from "@/components/ui/button";
+import { asset } from "@/Asset/asset";
 
 const avatars = [
-  "/Images/Clients/avatar-1.png",
-  "/Images/Clients/avatar-2.png",
-  "/Images/Clients/avatar-3.png",
-  "/Images/Clients/avatar-4.png",
-  "/Images/Clients/avatar-5.png",
+  asset("/Images/Clients/avatar-1.png"),
+  asset("/Images/Clients/avatar-2.png"),
+  asset("/Images/Clients/avatar-3.png"),
+  asset("/Images/Clients/avatar-4.png"),
+  asset("/Images/Clients/avatar-5.png"),
 ];
 
 const stats = [
   {
     value: "50,000+",
     label: "Image Edited Daily",
-    icon: "/Images/Illustration/stat-images.svg",
+    icon: asset("/Images/Illustration/stat-images.svg"),
   },
   {
     value: "42,000+",
     label: "Happy Clients",
-    icon: "/Images/Illustration/stat-clients.svg",
+    icon: asset("/Images/Illustration/stat-clients.svg"),
   },
   {
     value: "98%",
     label: "Client Satisfaction",
-    icon: "/Images/Illustration/stat-satisfaction.svg",
+    icon: asset("/Images/Illustration/stat-satisfaction.svg"),
   },
   {
     value: "6-24h",
     label: "Average Turnarounds",
-    icon: "/Images/Illustration/stat-turnaround.svg",
+    icon: asset("/Images/Illustration/stat-turnaround.svg"),
   },
 ];
 
@@ -93,10 +94,10 @@ export default function Hero() {
     >
       {/* Decorative curve */}
       <Image
-        src="/Images/BG/hero-curve-left.svg"
+        src={asset("/Images/BG/hero-curve-left.svg")}
         alt=""
         width={218}
-        height={473}
+        height={472}
         className="pointer-events-none absolute bottom-0 left-0 hidden h-[280px] w-auto lg:block xl:h-[472px]"
         aria-hidden
       />
@@ -108,7 +109,7 @@ export default function Hero() {
             <div className="flex flex-col gap-1">
               <div className="inline-flex w-fit items-center gap-1.5 rounded-full bg-[#0041ff]/10 px-2.5 py-2">
                 <Image
-                  src="/Images/Illustration/hero-ai-badge.svg"
+                  src={asset("/Images/Illustration/hero-ai-badge.svg")}
                   alt=""
                   width={24}
                   height={24}
@@ -126,9 +127,9 @@ export default function Hero() {
               </h1>
 
               <Image
-                src="/Images/Illustration/hero-underline.svg"
+                src={asset("/Images/Illustration/hero-underline.svg")}
                 alt=""
-                width={200}
+                width={198}
                 height={10}
                 className="mt-1 w-[140px] sm:w-[198px]"
                 aria-hidden
@@ -165,7 +166,7 @@ export default function Hero() {
               <div className="flex items-center">
                 {avatars.map((src, index) => (
                   <div
-                    key={src}
+                    key={src.src}
                     className="relative size-10 overflow-hidden rounded-full border-2 border-white"
                     style={{ marginLeft: index === 0 ? 0 : -20 }}
                   >
@@ -188,8 +189,8 @@ export default function Hero() {
           {/* Right visual */}
           <div className="flex w-full max-w-[640px] flex-col items-center gap-4">
             <BeforeAfterSlider
-              beforeSrc="/Images/Product/hero-before.jpg"
-              afterSrc="/Images/Product/hero-after.png"
+              beforeSrc={asset("/Images/Product/hero-before.jpg")}
+              afterSrc={asset("/Images/Product/hero-after.png")}
               priority
             />
             <div className="flex items-center gap-1" aria-hidden>

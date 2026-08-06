@@ -6,20 +6,21 @@ import { ArrowRight } from "lucide-react";
 
 import BeforeAfterSlider from "@/components/shared/BeforeAfterSlider";
 import { Button } from "@/components/ui/button";
+import { asset } from "@/Asset/asset";
 
 function getDetailsImages(service) {
   const key = service.detailsImageSlug || service.imageSlug || service.slug;
 
   if (key.startsWith("service-details-") || key.startsWith("services-hero-")) {
     return {
-      beforeSrc: `/Images/Product/${key}-before.webp`,
-      afterSrc: `/Images/Product/${key}-after.webp`,
+      beforeSrc: asset(`/Images/Product/${key}-before.webp`),
+      afterSrc: asset(`/Images/Product/${key}-after.webp`),
     };
   }
 
   return {
-    beforeSrc: `/Images/Product/service-${key}-before.webp`,
-    afterSrc: `/Images/Product/service-${key}-after.webp`,
+    beforeSrc: asset(`/Images/Product/service-${key}-before.webp`),
+    afterSrc: asset(`/Images/Product/service-${key}-after.webp`),
   };
 }
 

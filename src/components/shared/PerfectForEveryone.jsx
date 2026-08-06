@@ -7,22 +7,23 @@ import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import { asset } from "@/Asset/asset";
 
 const audiences = [
   {
-    image: "/Images/Illustration/audience-ecommerce.webp",
+    image: asset("/Images/Illustration/audience-ecommerce.webp"),
     title: "An ecommerce pro",
     description:
       "who wants to use your time to move the needle instead of fiddling around in Photoshop",
     large: true,
   },
   {
-    image: "/Images/Illustration/audience-sports.webp",
+    image: asset("/Images/Illustration/audience-sports.webp"),
     title: "A busy sports photographer",
     description: "with batches of edits due from a recent event",
   },
   {
-    image: "/Images/Illustration/audience-headshot.webp",
+    image: asset("/Images/Illustration/audience-headshot.webp"),
     title: "A headshot photographer",
     description:
       "with tight client deadlines and tons of other deliverable to wrangle",
@@ -55,10 +56,10 @@ export default function PerfectForEveryone({ home }) {
     >
       {isHome && (
         <Image
-          src="/Images/BG/hero-curve-left.svg"
+          src={asset("/Images/BG/hero-curve-left.svg")}
           alt=""
           width={218}
-          height={473}
+          height={472}
           className="pointer-events-none absolute bottom-0 left-0 hidden h-118 w-auto lg:block"
           aria-hidden
         />

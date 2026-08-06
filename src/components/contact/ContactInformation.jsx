@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, Mail, MapPin, Phone } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import { asset } from "@/Asset/asset";
 
 const contactItems = [
   {
@@ -59,7 +60,7 @@ export default function ContactInformation() {
           <div className="flex w-full max-w-[482px] flex-col">
             <div className="relative mx-auto aspect-[474/419] w-full max-w-[474px]">
               <Image
-                src="/Images/Illustration/contact-us-pana.png"
+                src={asset("/Images/Illustration/contact-us-pana.png")}
                 alt="Customer support agent ready to help with your project"
                 fill
                 className="object-contain"

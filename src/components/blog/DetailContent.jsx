@@ -4,6 +4,8 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { Share2 } from "lucide-react";
 
+import { asset } from "@/Asset/asset";
+
 export default function DetailContent({ details }) {
   const {
     heroImage,
@@ -88,7 +90,7 @@ export default function DetailContent({ details }) {
         <article className="min-w-0 flex-1 font-roboto">
           <div className="relative aspect-1256/600 w-full overflow-hidden">
             <Image
-              src={heroImage}
+              src={asset(heroImage)}
               alt={details.title}
               fill
               className="object-cover"
@@ -117,7 +119,7 @@ export default function DetailContent({ details }) {
                   <div className="mt-6 flex justify-center">
                     <div className="relative aspect-837/598 w-full max-w-[837px] overflow-hidden rounded-[19px]">
                       <Image
-                        src={infographic}
+                        src={asset(infographic)}
                         alt={infographicAlt}
                         fill
                         className="object-contain"

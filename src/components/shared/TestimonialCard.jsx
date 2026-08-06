@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { asset } from "@/Asset/asset";
 
 export default function TestimonialCard({
   company,
@@ -30,7 +31,7 @@ export default function TestimonialCard({
             </p>
             <div className="mt-2.5 flex items-end gap-1">
               <Image
-                src="/Images/Icons/web.svg"
+                src={asset("/Images/Icons/web.svg")}
                 alt=""
                 width={15}
                 height={15}
@@ -68,7 +69,7 @@ export default function TestimonialCard({
               {reviewerRole}
             </p>
             <Image
-              src="/Images/Illustration/stars-5.svg"
+              src={asset("/Images/Illustration/stars-5.svg")}
               alt="5 out of 5 stars"
               width={97}
               height={19}

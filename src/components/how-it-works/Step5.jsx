@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
+import { asset } from "@/Asset/asset";
 
 const perks = [
   "Super fast deliveryy",
@@ -21,7 +22,7 @@ export default function Step5() {
         {/* Left — illustration */}
         <div className="relative aspect-[600/340] w-full max-w-[600px] shrink-0">
           <Image
-            src="/Images/Illustration/how-it-works-step5.png"
+            src={asset("/Images/Illustration/how-it-works-step5.png")}
             alt="Download edited images via Dropbox, Google Drive, or FTP"
             fill
             className="object-contain"
@@ -47,7 +48,7 @@ export default function Step5() {
             {perks.map((perk) => (
               <li key={perk} className="flex items-center gap-2.5">
                 <Image
-                  src="/Images/Icons/check-circle-blue.svg"
+                  src={asset("/Images/Icons/check-circle-blue.svg")}
                   alt=""
                   width={16}
                   height={16}

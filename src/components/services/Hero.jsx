@@ -6,31 +6,32 @@ import { ArrowRight } from "lucide-react";
 
 import HeroShowcaseCard from "@/components/services/HeroShowcaseCard";
 import { Button } from "@/components/ui/button";
+import { asset } from "@/Asset/asset";
 
 const cards = [
   {
     title: "Product Photo",
     description: "Clean cutouts for any background",
-    beforeSrc: "/Images/Product/services-hero-product-before.webp",
-    afterSrc: "/Images/Product/services-hero-product-after.webp",
+    beforeSrc: asset("/Images/Product/services-hero-product-before.webp"),
+    afterSrc: asset("/Images/Product/services-hero-product-after.webp"),
   },
   {
     title: "Background Removal",
     description: "Clean cutouts for any background",
-    beforeSrc: "/Images/Product/services-hero-background-removal-before.webp",
-    afterSrc: "/Images/Product/services-hero-background-removal-after.webp",
+    beforeSrc: asset("/Images/Product/services-hero-background-removal-before.webp"),
+    afterSrc: asset("/Images/Product/services-hero-background-removal-after.webp"),
   },
   {
     title: "Ecommerce Photo",
     description: "Clean cutouts for any background",
-    beforeSrc: "/Images/Product/services-hero-ecommerce-before.webp",
-    afterSrc: "/Images/Product/services-hero-ecommerce-after.webp",
+    beforeSrc: asset("/Images/Product/services-hero-ecommerce-before.webp"),
+    afterSrc: asset("/Images/Product/services-hero-ecommerce-after.webp"),
   },
   {
     title: "Image Masking",
     description: "Clean cutouts for any background",
-    beforeSrc: "/Images/Product/services-hero-image-masking-before.webp",
-    afterSrc: "/Images/Product/services-hero-image-masking-after.webp",
+    beforeSrc: asset("/Images/Product/services-hero-image-masking-before.webp"),
+    afterSrc: asset("/Images/Product/services-hero-image-masking-after.webp"),
   },
 ];
 

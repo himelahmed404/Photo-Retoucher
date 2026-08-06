@@ -6,6 +6,7 @@ import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import { asset } from "@/Asset/asset";
 
 export default function Hero() {
   return (
@@ -47,7 +48,7 @@ export default function Hero() {
 
         <div className="relative mx-auto aspect-[668/490] w-full max-w-[668px] shrink-0">
           <Image
-            src="/Images/Illustration/how-it-works-hero-visual.png"
+            src={asset("/Images/Illustration/how-it-works-hero-visual.png")}
             alt="Five-step editing process: Upload, Set Timeline, Share Details, Edit, Delivery"
             fill
             className="object-contain"

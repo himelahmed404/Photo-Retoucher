@@ -4,34 +4,35 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 
 import BeforeAfterSlider from "@/components/shared/BeforeAfterSlider";
+import { asset } from "@/Asset/asset";
 
 const DEFAULT_GALLERY = [
   {
     title: "Fine Feather Masking",
     description:
       "Fine From simple clipping paths to advanced photo retouching,",
-    beforeSrc: "/Images/Product/gallery-handbag-before.webp",
-    afterSrc: "/Images/Product/gallery-handbag-after.webp",
+    beforeSrc: asset("/Images/Product/gallery-handbag-before.webp"),
+    afterSrc: asset("/Images/Product/gallery-handbag-after.webp"),
   },
   {
     title: "Complex Object Masking",
     description:
       "Clean cutouts for intricate products with multiple overlapping edges.",
-    beforeSrc: "/Images/Product/gallery-bottles-before.webp",
-    afterSrc: "/Images/Product/gallery-bottles-after.webp",
+    beforeSrc: asset("/Images/Product/gallery-bottles-before.webp"),
+    afterSrc: asset("/Images/Product/gallery-bottles-after.webp"),
   },
   {
     title: "Apparel Masking",
     description:
       "Precise masking for clothing, fabrics, and soft product edges.",
-    beforeSrc: "/Images/Product/gallery-onesie-before.webp",
-    afterSrc: "/Images/Product/gallery-onesie-after.webp",
+    beforeSrc: asset("/Images/Product/gallery-onesie-before.webp"),
+    afterSrc: asset("/Images/Product/gallery-onesie-after.webp"),
   },
   {
     title: "Hair & Detail Masking",
     description: "Remove backgrounds from hair, fur, and difficult borders.",
-    beforeSrc: "/Images/Product/gallery-girl-before.webp",
-    afterSrc: "/Images/Product/gallery-girl-after.webp",
+    beforeSrc: asset("/Images/Product/gallery-girl-before.webp"),
+    afterSrc: asset("/Images/Product/gallery-girl-after.webp"),
   },
 ];
 
