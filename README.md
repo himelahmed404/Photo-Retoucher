@@ -58,7 +58,6 @@ src/
 ├── components/          # UI by page (landing, services, shared, …)
 ├── lib/                 # Auth helpers, utilities
 └── Asset/               # Images and JSON data
-public/                  # Static assets and data
 ```
 
 ## Pages
